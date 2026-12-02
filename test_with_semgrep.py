@@ -465,7 +465,7 @@ if __name__ == "__main__":
     config = load_vuln_config()
     
     # Set to None to scan all snippets, or a number to limit
-    MAX_SNIPPETS = 10  # Remove or set to None for full scan
+    MAX_SNIPPETS = 179  # Remove or set to None for full scan
 
     print("="*60)
     print("SEMGREP THREE-STAGE COMPARISON (PER VULNERABILITY)")

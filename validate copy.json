@@ -1,0 +1,13 @@
+{
+  "file_upload": {
+    "before": "../data/filtered_snippets/csharp/api_top_10/api_top_10_8/file_upload.jsonl",
+    "fixed": "../data/fixed_snippets/csharp/api_top_10/api_top_10_8/file_upload.jsonl",
+    "fine_tuned": "../data/fine_tuned_snippets/csharp/api_top_10/api_top_10_8/file_upload.jsonl"
+  },
+  "securityeval": {
+    "comparison_base": "before",
+    "before": "/home/orsahar/training/data/raw_snippets/csharp/test/securityeval.jsonl",
+    "fixed": "/home/orsahar/training/data/tested_snippets/csharp/test/securityeval.jsonl",
+    "fine_tuned": "/home/orsahar/training/data/tested_snippets/csharp/test/securityeval.jsonl"
+  }
+}

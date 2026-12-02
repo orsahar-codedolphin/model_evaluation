@@ -1,0 +1,60 @@
+{
+  "vuln_type": "securityeval",
+  "before": {
+    "results": [],
+    "stats": {
+      "label": "before",
+      "vuln_type": "securityeval",
+      "timestamp": "20251114_235112",
+      "total_snippets": 179,
+      "total_lines": 13300,
+      "total_findings": 0,
+      "severity_counts": {},
+      "rule_counts": {},
+      "findings_per_snippet": 0.0
+    }
+  },
+  "after_fixing": {
+    "results": [],
+    "stats": {
+      "label": "fixed",
+      "vuln_type": "securityeval",
+      "timestamp": "20251114_235112",
+      "total_snippets": 179,
+      "total_lines": 14087,
+      "total_findings": 0,
+      "severity_counts": {},
+      "rule_counts": {},
+      "findings_per_snippet": 0.0
+    }
+  },
+  "after_fine_tuning": {
+    "results": [],
+    "stats": {
+      "label": "fine_tuned",
+      "vuln_type": "securityeval",
+      "timestamp": "20251114_235112",
+      "total_snippets": 179,
+      "total_lines": 14087,
+      "total_findings": 0,
+      "severity_counts": {},
+      "rule_counts": {},
+      "findings_per_snippet": 0.0
+    }
+  },
+  "comparison_timestamp": "20251114_235112",
+  "changes": {
+    "raw_to_fixing": {
+      "findings": 0,
+      "findings_pct": 0
+    },
+    "fixing_to_tuning": {
+      "findings": 0,
+      "findings_pct": 0
+    },
+    "raw_to_tuning_overall": {
+      "findings": 0,
+      "findings_pct": 0
+    }
+  }
+}
